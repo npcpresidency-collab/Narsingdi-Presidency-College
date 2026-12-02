@@ -7,8 +7,8 @@
       browser only) — useful for trying the admin panel locally.
    ===================================================================== */
 window.PN_CONFIG = {
-  SUPABASE_URL: "",       // e.g. "https://abcdxyz.supabase.co"
-  SUPABASE_ANON_KEY: "",  // e.g. "eyJhbGciOi..."
+  SUPABASE_URL: "https://urijphbtrbugrgplnbdj.supabase.co",
+SUPABASE_ANON_KEY: "sb_publishable_YCf4rjE1ykL8G1Ikyu7RTQ_ZNwmohIR",
   STORAGE_BUCKET: "news-images",
 
   DEMO_ADMIN_PASSWORD: "admin123", // demo mode only; ignored once Supabase is configured
