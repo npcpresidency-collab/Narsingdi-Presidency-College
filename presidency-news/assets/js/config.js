@@ -7,7 +7,7 @@
       browser only) — useful for trying the admin panel locally.
    ===================================================================== */
 window.PN_CONFIG = {
-  SUPABASE_URL: "https://urijphbtrbugrgplnbdj.supabase.co",
+  SUPABASE_URL: "https://urjiphbtrbugrgplnbdj.supabase.co",
 SUPABASE_ANON_KEY: "sb_publishable_YCf4rjE1ykL8G1Ikyu7RTQ_ZNwmohIR",
   STORAGE_BUCKET: "news-images",
 
